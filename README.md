@@ -156,3 +156,6 @@ For workflow yaml file syntax and command syntax, follow this [README](cmd/READM
     ├── tasks
     └── workflow
 ```
+## License
+
+Copyright 2021 Ankur Soni. Licensed under the [Apache License, Version 2.0](LICENSE).
